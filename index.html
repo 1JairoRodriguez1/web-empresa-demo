@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jairo Rodríguez | Desarrollo Web y Automatización con IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">JR<span>.dev</span></a>
+      <nav class="nav-links">
+        <a href="#servicios">Servicios</a>
+        <a href="#planes">Planes</a>
+        <a href="#contacto" class="btn btn-sm">Cotizar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="badge">Automatización &amp; Software a Medida</span>
+        <h1>Impulsa tu empresa con <span>Webs Modernas</span> y <span>Agentes de IA 24/7</span></h1>
+        <p>
+          Diseñamos páginas web que venden, bots de WhatsApp/Telegram que atienden clientes todo el día
+          y automatizaciones que ahorran horas de trabajo manual cada semana.
+        </p>
+        <div class="hero-actions">
+          <a href="#contacto" class="btn btn-primary">Solicitar cotización gratis</a>
+          <a href="#servicios" class="btn btn-outline">Ver servicios</a>
+        </div>
+        <div class="metrics">
+          <div><strong>24/7</strong><span>Atención automatizada</span></div>
+          <div><strong>&lt; 7 días</strong><span>Entrega de tu primera web</span></div>
+          <div><strong>100%</strong><span>Soporte directo</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section">
+      <div class="container">
+        <h2 class="section-title">Servicios que generan resultados</h2>
+        <p class="section-subtitle">Soluciones prácticas pensadas para negocios y empresas que quieren crecer sin complicaciones técnicas.</p>
+        <div class="grid-3">
+          <article class="card">
+            <div class="icon">🌐</div>
+            <h3>Páginas Web Profesionales</h3>
+            <p>Sitios rápidos, adaptados a celular y optimizados para convertir visitantes en clientes por WhatsApp.</p>
+          </article>
+          <article class="card">
+            <div class="icon">🤖</div>
+            <h3>Bots y Agentes con IA</h3>
+            <p>Asistentes inteligentes en WhatsApp o Telegram que responden preguntas, cotizan y agendan citas 24/7.</p>
+          </article>
+          <article class="card">
+            <div class="icon">⚡</div>
+            <h3>Automatización de Procesos</h3>
+            <p>Conectamos formularios, hojas de cálculo, correos y reportes para eliminar tareas repetitivas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="planes" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Planes transparentes</h2>
+        <p class="section-subtitle">Elige el punto de partida ideal para tu negocio. Todos los planes incluyen acompañamiento.</p>
+        <div class="grid-3">
+          <article class="card pricing">
+            <h3>Presencia Web</h3>
+            <p class="price">$180 <span>USD</span></p>
+            <ul>
+              <li>Landing page profesional responsiva</li>
+              <li>Botón directo a WhatsApp</li>
+              <li>Formulario de contacto</li>
+              <li>Publicación en internet incluida</li>
+            </ul>
+            <a href="#contacto" class="btn btn-outline btn-block">Elegir plan</a>
+          </article>
+
+          <article class="card pricing featured">
+            <span class="pill">Más popular</span>
+            <h3>Web + Agente IA</h3>
+            <p class="price">$350 <span>USD</span></p>
+            <ul>
+              <li>Sitio web completo para tu negocio</li>
+              <li>Bot con IA respondiendo 24/7</li>
+              <li>Notificaciones automáticas a tu celular</li>
+              <li>30 días de soporte y ajustes</li>
+            </ul>
+            <a href="#contacto" class="btn btn-primary btn-block">Elegir plan</a>
+          </article>
+
+          <article class="card pricing">
+            <h3>Mantenimiento Mensual</h3>
+            <p class="price">$50 <span>USD/mes</span></p>
+            <ul>
+              <li>Cambios rápidos solicitados por chat</li>
+              <li>Monitoreo y copias de seguridad</li>
+              <li>Actualizaciones de contenido y precios</li>
+              <li>Soporte prioritario</li>
+            </ul>
+            <a href="#contacto" class="btn btn-outline btn-block">Elegir plan</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <div class="container contact-box">
+        <div>
+          <h2>¿Listo para modernizar tu negocio?</h2>
+          <p>Déjanos tus datos y te respondemos hoy mismo por WhatsApp con una propuesta clara.</p>
+        </div>
+        <form id="contactForm" class="contact-form">
+          <input type="text" id="nombre" placeholder="Tu nombre" required />
+          <input type="text" id="empresa" placeholder="Nombre de tu negocio o empresa" required />
+          <select id="servicio">
+            <option value="Página Web Profesional">Página Web Profesional</option>
+            <option value="Bot / Agente con IA">Bot / Agente con IA</option>
+            <option value="Automatización de Procesos">Automatización de Procesos</option>
+            <option value="Plan Web + Agente IA">Plan Web + Agente IA</option>
+          </select>
+          <textarea id="mensaje" rows="3" placeholder="Cuéntanos brevemente qué necesitas..."></textarea>
+          <button type="submit" class="btn btn-primary btn-block">Enviar por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 Jairo Rodríguez — Ingeniería de Software y Automatización con IA.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
